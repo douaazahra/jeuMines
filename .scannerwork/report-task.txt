@@ -1,0 +1,6 @@
+projectKey=jeuTest
+serverUrl=http://localhost:9000
+serverVersion=26.9.0.129388
+dashboardUrl=http://localhost:9000/dashboard?id=jeuTest
+ceTaskId=4a47b906-bb9d-420b-9eef-c6f0487aea86
+ceTaskUrl=http://localhost:9000/api/ce/task?id=4a47b906-bb9d-420b-9eef-c6f0487aea86
